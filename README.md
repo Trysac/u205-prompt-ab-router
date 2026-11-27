@@ -1,7 +1,6 @@
 # prompt-ab-router
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-prompt-ab-router)](https://pypi.org/project/trysac-prompt-ab-router/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-prompt-ab-router)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u205-prompt-ab-router/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u205-prompt-ab-router/actions/workflows/ci.yml)
 
 Assign prompt variants to users with a stable salted SHA-256 hash, log first exposures with bounded memory and check the sample ratio mismatch of an experiment
@@ -12,10 +11,12 @@ Random per-request routing makes the same user see multiple prompt variants and 
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-prompt-ab-router
+pip install "git+https://github.com/Trysac/u205-prompt-ab-router"
 # or
-uv add trysac-prompt-ab-router
+uv add "git+https://github.com/Trysac/u205-prompt-ab-router"
 ```
 
 The import package is `prompt_ab_router`. Requires Python 3.10 or newer. No runtime dependencies.
